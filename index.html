@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order Management</title>
+  <link rel="stylesheet" href="./style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+</head>
+<body>
+
+<section class="dashboard">
+  <div class="sidebar">
+    <div class="menu-container">
+      <a href="#" class="menu-item-link">
+        <div class="menu-item">
+          <div class="menu-item-icon">
+            <img class="menu-item-icon" src="./Images/cuida_dashboard-outline.svg" alt="">
+          </div>
+
+          <div class="menu-item-text">
+            <span class="menu-item-link-text">Dashboard</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="menu-item-link">
+        <div class="menu-item">
+          <div class="menu-item-icon">
+            <img class="menu-item-icon" src="./Images/lets-icons_order.svg" alt="">
+          </div>
+
+          <div class="menu-item-text">
+            <span class="menu-item-link-text">Orders</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="menu-item-link">
+        <div class="menu-item">
+          <div class="menu-item-icon">
+            <img class="menu-item-icon" src="./Images/ic_outline-people.svg" alt="">
+          </div>
+
+          <div class="menu-item-text">
+            <span class="menu-item-link-text">Customers</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="menu-item-link">
+        <div class="menu-item">
+          <div class="menu-item-icon">
+            <img class="menu-item-icon" src="./Images/uil_cart.svg" alt="">
+          </div>
+
+          <div class="menu-item-text">
+            <span class="menu-item-link-text">Shoppers</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="menu-item-link">
+        <div class="menu-item">
+          <div class="menu-item-icon">
+            <img class="menu-item-icon" src="./Images/healthicons_money-bag-outline.svg" alt="">
+          </div>
+
+          <div class="menu-item-text">
+            <span class="menu-item-link-text">Payments</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="menu-item-link">
+        <div class="menu-item">
+          <div class="menu-item-icon">
+            <img class="menu-item-icon" src="./Images/akar-icons_location.svg" alt="">
+          </div>
+
+          <div class="menu-item-text">
+            <span class="menu-item-link-text">Location</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="menu-item-link">
+        <div class="menu-item">
+          <div class="menu-item-icon">
+            <img class="menu-item-icon" src="./Images/tabler_message.svg" alt="">
+          </div>
+
+          <div class="menu-item-text">
+            <span class="menu-item-link-text">Messages</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="menu-item-link">
+        <div class="menu-item">
+          <div class="menu-item-icon">
+            <img class="menu-item-icon" src="./Images/ic_outline-inventory.svg" alt="">
+          </div>
+
+          <div class="menu-item-text">
+            <span class="menu-item-link-text">Inventory</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="menu-item-link">
+        <div class="menu-item">
+          <div class="menu-item-icon">
+            <img class="menu-item-icon" src="./Images/hugeicons_analytics-up.svg" alt="">
+          </div>
+
+          <div class="menu-item-text">
+            <span class="menu-item-link-text">Reports</span>
+          </div>
+        </div>
+      </a>
+
+      <a href="#" class="menu-item-link">
+        <div class="menu-item">
+          <div class="menu-item-icon">
+            <img class="menu-item-icon" src="./Images/solar_settings-linear.svg" alt="">
+          </div>
+
+          <div class="menu-item-text">
+            <span class="menu-item-link-text">Settings</span>
+          </div>
+        </div>
+      </a>
+    </div>
+
+    <div class="sidebar-button">
+      <a href="#" class="menu-button-link">
+        <div class="menu-item">
+          <div class="menu-item-icon">
+            <img class="menu-item-icon" src="./Images/humbleicons_logout.svg" alt="">
+          </div>
+
+          <div class="menu-item-text">
+            <span>Log out</span>
+          </div>
+        </div>
+      </a>
+    </div>
+  </div>
+
+  <div class="content-area">
+    <div class="header">
+      <div class="search">
+        <img src="./Images/search-normal.svg" alt="">
+        <input type="text" class="search-input" placeholder="Search">
+      </div>
+
+      <div class="notification-and-avatar-container">
+        <div class="notify-bell">
+          <img src="./Images/order-bell.svg" alt="">
+        </div>
+
+        <div class="avatar-container">
+          <div class="avatar-image">
+            <!-- <img src="./Images/good-face.jpg" alt=""> -->
+          </div>
+
+          <div class="avatar-text">
+            <p>Grace</p>
+            <p>in-store Shopper</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="main-content">
+      <div class="top-main-container">
+        <div class="overview-container">
+          <h2>Overview</h2>
+        </div>
+
+        <div class="progress-and-revenue-container">
+          <div class="metric-card">
+            <div class="top-metric-card">
+              <div class="metric-caption">
+                <div class="metric-text">
+                  <p>Today's Order</p>
+                </div>
+
+                <div class="metric-dot">
+                  <img src="./Images/more-vertical.svg" alt="">
+                </div>
+              </div>
+
+              <div class="metric-number">
+                <p>500</p>
+              </div>
+            </div>
+
+            <div class="bottom-metric-card">
+              <div class="scale-icon">
+                <img src="./Images/trending-up.svg" alt="">
+              </div>
+
+              <div class="10-text">
+                <span>10%</span>
+              </div>
+
+              <div class="versus-text">
+                <span>vs last month</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="metric-card">
+            <div class="top-metric-card">
+              <div class="metric-caption">
+                <div class="metric-text">
+                  <p>Orders in Progress</p>
+                </div>
+
+                <div class="metric-dot">
+                  <img src="./Images/more-vertical.svg" alt="">
+                </div>
+              </div>
+
+              <div class="metric-number">
+                <p>20</p>
+              </div>
+            </div>
+
+            <div class="bottom-metric-card">
+              <div class="scale-icon">
+                <img src="./Images/trending-up.svg" alt="">
+              </div>
+
+              <div class="10-text">
+                <span>10%</span>
+              </div>
+
+              <div class="versus-text">
+                <span>vs last month</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="metric-card">
+            <div class="top-metric-card">
+              <div class="metric-caption">
+                <div class="metric-text">
+                  <p>Today's Revenue</p>
+                </div>
+
+                <div class="metric-dot">
+                  <img src="./Images/more-vertical.svg" alt="">
+                </div>
+              </div>
+
+              <div class="metric-number">
+                <p>#50,000</p>
+              </div>
+            </div>
+
+            <div class="bottom-metric-card">
+              <div class="scale-icon">
+                <img src="./Images/scale-down.svg" alt="">
+              </div>
+
+              <div class="10-text">
+                <span>10%</span>
+              </div>
+
+              <div class="versus-text">
+                <span>vs last month</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="metric-card">
+            <div class="top-metric-card">
+              <div class="metric-caption">
+                <div class="metric-text">
+                  <p>Active Shoppers</p>
+                </div>
+
+                <div class="metric-dot">
+                  <img src="./Images/more-vertical.svg" alt="">
+                </div>
+              </div>
+
+              <div class="metric-number">
+                <p>10</p>
+              </div>
+            </div>
+
+            <div class="bottom-metric-card">
+              <div class="scale-icon">
+                <img src="./Images/trending-up.svg" alt="">
+              </div>
+
+              <div class="10-text">
+                <span>10%</span>
+              </div>
+
+              <div class="versus-text">
+                <span>vs last month</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="bottom-main-container">
+        <div class="orders-container">
+          <h2>Orders</h2>
+        </div>
+
+        <div class="orders-tracking-container">
+          <div class="orders-search-and-filter-container">
+            <div class="search">
+              <img src="./Images/search-normal.svg" alt="">
+              <input type="text" class="search-input" placeholder="Search by name, date, order number or status">
+            </div>
+
+            <div class="filter-container">
+              <span>filter</span>
+              <img src="./Images/chevron-down.svg" alt="">
+            </div>
+          </div>
+
+          <div class="orders-table">
+            <table>
+              <thead>
+                <tr>
+                  <th>
+                    <input type="checkbox" name="" id="">
+                    Customer Name & Order Number
+                  </th>
+                  <th>Amount</th>
+                  <th>Date</th>
+                  <th>Shoppers</th>
+                  <th>Status</th>
+                  <th></th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    <input type="checkbox" name="customer" id="customer">
+                    <div class="tabtext">
+                      <p>Breanna Butler</p>
+                      <p>001267</p>
+                    </div>
+                  </td>
+                  <td>$10, 000</td>
+                  <td>15/06/2025</td>
+                  <td>Not assigned</td>
+                  <td class="warning">Pending</td>
+                  <td><span class="material-symbols-outlined">more_vert</span></td>
+                </tr>
+                <tr>
+                  <td>
+                    <input type="checkbox" name="customer" id="customer">
+                    <div class="tabtext">
+                      <p>Breanna Butler</p>
+                      <p>001267</p>
+                    </div>
+                  </td>
+                  <td>$10, 000</td>
+                  <td>15/06/2025</td>
+                  <td>Not assigned</td>
+                  <td class="warning">Pending</td>
+                  <td><span class="material-symbols-outlined">more_vert</span></td>
+                </tr>
+                <tr>
+                  <td>
+                    <input type="checkbox" name="customer" id="customer">
+                    <div class="tabtext">
+                      <p>Breanna Butler</p>
+                      <p>001267</p>
+                    </div>
+                  </td>
+                  <td>$10, 000</td>
+                  <td>15/06/2025</td>
+                  <td>Not assigned</td>
+                  <td class="warning">Pending</td>
+                  <td><span class="material-symbols-outlined">more_vert</span></td>
+                </tr>
+                <tr>
+                  <td>
+                    <input type="checkbox" name="customer" id="customer">
+                    <div class="tabtext">
+                      <p>Breanna Butler</p>
+                      <p>001267</p>
+                    </div>
+                  </td>
+                  <td>$10, 000</td>
+                  <td>15/06/2025</td>
+                  <td>Not assigned</td>
+                  <td class="warning">Pending</td>
+                  <td><span class="material-symbols-outlined">more_vert</span></td>
+                </tr>
+                <tr>
+                  <td>
+                    <input type="checkbox" name="customer" id="customer">
+                    <div class="tabtext">
+                      <p>Breanna Butler</p>
+                      <p>001267</p>
+                    </div>
+                  </td>
+                  <td>$10, 000</td>
+                  <td>15/06/2025</td>
+                  <td>Not assigned</td>
+                  <td class="warning">Pending</td>
+                  <td><span class="material-symbols-outlined">more_vert</span></td>
+                </tr>
+                <tr>
+                  <td>
+                    <input type="checkbox" name="customer" id="customer">
+                    <div class="tabtext">
+                      <p>Breanna Butler</p>
+                      <p>001267</p>
+                    </div>
+                  </td>
+                  <td>$10, 000</td>
+                  <td>15/06/2025</td>
+                  <td>Not assigned</td>
+                  <td class="warning">Pending</td>
+                  <td><span class="material-symbols-outlined">more_vert</span></td>
+                </tr>
+                <tr>
+                  <td>
+                    <input type="checkbox" name="customer" id="customer">
+                    <div class="tabtext">
+                      <p>Breanna Butler</p>
+                      <p>001267</p>
+                    </div>
+                  </td>
+                  <td>$10, 000</td>
+                  <td>15/06/2025</td>
+                  <td>Not assigned</td>
+                  <td class="warning">Pending</td>
+                  <td><span class="material-symbols-outlined">more_vert</span></td>
+                </tr>
+                <tr>
+                  <td>
+                    <input type="checkbox" name="customer" id="customer">
+                    <div class="tabtext">
+                      <p>Breanna Butler</p>
+                      <p>001267</p>
+                    </div>
+                  </td>
+                  <td>$10, 000</td>
+                  <td>15/06/2025</td>
+                  <td>Not assigned</td>
+                  <td class="warning">Pending</td>
+                  <td><span class="material-symbols-outlined">more_vert</span></td>
+                </tr>
+                <tr>
+                  <td>
+                    <input type="checkbox" name="customer" id="customer">
+                    <div class="tabtext">
+                      <p>Breanna Butler</p>
+                      <p>001267</p>
+                    </div>
+                  </td>
+                  <td>$10, 000</td>
+                  <td>15/06/2025</td>
+                  <td>Not assigned</td>
+                  <td class="warning">Pending</td>
+                  <td><span class="material-symbols-outlined">more_vert</span></td>
+                </tr>
+                <tr>
+                  <td>
+                    <input type="checkbox" name="customer" id="customer">
+                    <div class="tabtext">
+                      <p>Breanna Butler</p>
+                      <p>001267</p>
+                    </div>
+                  </td>
+                  <td>$10, 000</td>
+                  <td>15/06/2025</td>
+                  <td>Not assigned</td>
+                  <td class="warning">Pending</td>
+                  <td><span class="material-symbols-outlined">more_vert</span></td>
+                </tr>
+
+              </tbody>
+            </table>
+
+          </div>
+
+          <div class="pagination">
+            <div class="pagination-text">
+              <p>Showing 1 to 10 of 100 results</p>
+            </div>
+
+            <div class="pagination-icon">
+              <span class="material-symbols-outlined">chevron_left</span>
+              <span class="material-symbols-outlined">chevron_right</span>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+  
+</section>
+  
+</body>
+</html>

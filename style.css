@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+:root {
+  /* Typography */
+  --fontSize-xs: 0.5rem;
+  --fontSize-small: 0.875rem;
+  --fontSize-medium: 1rem;
+  --fontSize-sideIcon: 1.4rem;
+  --fontSize-large: 1.5rem;
+  --fontWeight-xs: 300;
+  --fontWeight-small: 400;
+  --fontWeight-medium: 500;
+  --fontWeight-semiBold: 600;
+  --fontWeight-Bold: 700;
+  --letterSpacing-small: -1px;
+  --letterSpacing-medium: -0.5px;
+  --letterSpacing-normal: -0.85px;
+  --lineHeight-small: 24px;
+  --lineHeight-medium: 33px;
+  --lineHeight-big: 44px;
+
+  /* Spacing */
+  --space1: 0.25rem;
+  --space2: 0.5rem;
+  --space3: 0.625rem;
+  --space4: 0.75rem;
+  --space5: 0.875rem;
+  --space6: 1rem;
+  --space7: 1.25rem;
+  --space8: 1.313rem;
+  --space9: 1.5rem;
+  --space10: 1.75rem;
+  --space11: 2rem;
+  --space12: 2.25rem;
+  --space13: 2.5rem;
+  --space14: 2.562rem;
+  --space15: 2.75rem;
+  --space16: 3rem;
+  --space17: 3.25rem;
+  --space18: 4rem;
+  --space19: 7.5rem;
+
+  /* Radius */
+  --radius1: 0.3rem;
+  --radius2: 0.5rem;
+  --radius3: 1rem;
+  --radius4: 1.5rem;
+  --radius5: 2rem;
+  --radius6: 2.75rem;
+  --radius7: 3.25rem;
+
+  /* Color */
+  --dashboardColor: #f8f8f8;
+  --sidebarBgColor: #ffffff;
+  --sidebarBorderColor: #d9d9d9;
+  --bodyTextColor1: #121212;
+  --bodyTextColor2: #98a2b3;
+  --borderColor: #f2f4f7;
+  --sidebarHoverColor: #06a1fb;
+  --radioBtnColor: #eaecf0;
+  --settingsColor: #000000;
+
+  /* Clamp Variables */
+  --minimumSizeH1: 1.5rem;
+  --maximumSizeH1: 2.5rem;
+  --clampVariableH1: clamp(var(--minimumSizeH1), 1vw + 0.8rem, var(--maximumSizeH1));
+
+  --minimumSizeH3: 1rem;
+  --maximumSizeH3: 1.5rem;
+  --clampVariableH3: clamp(var(--minimumSizeH3), 1vw + 0.8rem, var(--maximumSizeH3));
+}
+
+.dashboard {
+  width: 100%;
+  height: 100vh;
+  background-color: var(--dashboardColor);
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: start;
+}
+
+.sidebar {
+  background-color: var(--sidebarBgColor);
+  width: 20%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: start;
+}
+
+.content-area {
+  height: 100vh;
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+}
+
+.header {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
